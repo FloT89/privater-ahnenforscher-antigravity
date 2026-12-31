@@ -1,0 +1,23 @@
+VERZEICHNIS DER KENNUNGEN
+Nur für dieses eine Projekt. Eine Nummer bleibt auch nach einer Korrektur erhalten.
+
+Projektkürzel
+Datum
+Ausgangsperson und dauerhafter Bezug für die Generationen
+Führender Baum und Ablageort
+Verantwortliche Person
+
+Je Eintrag in einer eigenen Zeile
+Kennung / Kurzbezeichnung / Datei / ggf. Programmkennung / Stand / frühere Kennung
+
+Personen P
+
+Familien oder Beziehungsgruppen F
+
+Orte O
+
+Quellen Q
+
+Fundstellen Z mit Verweis zur Quelle Q
+
+Forschungsfragen R ab Generation 2

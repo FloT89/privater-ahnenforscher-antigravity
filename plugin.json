@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ahnenforscher",
+  "displayName": "Privater Ahnenforscher",
+  "version": "2.0.0",
+  "description": "Familienforschung mit Belegen: Archive und Kirchenbücher finden, alte Einträge lesen, GEDCOM prüfen und exportieren, Familienbuch erstellen.",
+  "logo": "assets/baum.svg",
+  "suggestedPrompts": [
+    "Starte mit der Übung Papierbach.",
+    "Wo kann ich nach einem Wiener Wohnsitz von 1920 suchen?",
+    "Auf welches Datum fiel der Pfingstsonntag 1890 im gregorianischen Kalender?"
+  ],
+  "author": {
+    "name": "Florian Tiefenbacher",
+    "url": "https://ahnenforscher.florian-tiefenbacher.chatgpt.site/"
+  },
+  "homepage": "https://ahnenforscher.florian-tiefenbacher.chatgpt.site/",
+  "repository": "https://github.com/FloT89/privater-ahnenforscher-antigravity",
+  "license": "Proprietary",
+  "keywords": [
+    "genealogie",
+    "ahnenforschung",
+    "stammbaum",
+    "kirchenbuch",
+    "gedcom",
+    "family-history"
+  ]
+}

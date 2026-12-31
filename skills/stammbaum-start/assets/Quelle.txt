@@ -1,0 +1,24 @@
+QUELLENKARTE
+Kopie nach privat/quellen. Als Q-Nummer mit der Endung .txt speichern.
+
+Quelle Q, Titel und Art
+Archiv, Bestand, Signatur, Pfarre, Buch und Zeitraum
+Urheber, Besitzer und Herkunft
+Original, Index, Abschrift oder Erzählung
+Unveränderte Datei mit Ablageort oder Kennung im Archiv
+Nutzungsrecht, Freigabe und Einschränkungen
+Abhängigkeit von anderen Quellen
+
+Je genauer Stelle einen eigenen Abschnitt kopieren
+Fundstelle Z, Abruf- oder Prüfdatum
+Geschriebene Seite oder Blatt, Aufnahme, Nummer, Zeile und Spalte
+Stabiler Verweis oder Ablageort
+Wortlaut in der Schreibweise der Quelle
+Unleserlich als [unleserlich], unsicher als [Lesung?]
+Übersetzung oder heutige Schreibweise getrennt
+
+Je Aussage
+Person P, Stelle Z, konkrete Aussage
+Was steht tatsächlich dort? Was ist meine Schlussfolgerung?
+Bewertung, Einwand und Grenze
+Betroffene Akten und Darstellungen

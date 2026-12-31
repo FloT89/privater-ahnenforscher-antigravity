@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<title>Familienbuch Papierbach</title>
+<style>
+body { max-width: 42em; margin: 3em auto; padding: 1em;
+       font: 1.15em/1.6 Georgia; color: #193b34; }
+a { color: #185646; }
+</style>
+<h1 id="start">Familienbuch Papierbach</h1>
+<p>Erfundener Übungsfall</p>
+<p><a href="#marta">Marta Lind</a></p>
+<h2 id="marta">Marta Lind</h2>
+<p>Taufe am 6. Mai 1888 in Papierbach. Geburtstag unbekannt.</p>
+<p>1911 heiratete sie Georg Kern.</p>
+<p><a href="#beleg">Wie wissen wir das?</a></p>
+<h2 id="beleg">Zwei Einträge im Vergleich</h2>
+<p>Das Trauungsbuch und das Taufbuch nennen dasselbe
+Elternpaar und Haus 12.</p>
+<a href="#start">Zum Anfang</a>
+</html>

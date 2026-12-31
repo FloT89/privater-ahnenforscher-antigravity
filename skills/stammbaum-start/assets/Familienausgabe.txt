@@ -1,0 +1,15 @@
+PERSONENREGISTER UND LESEFASSUNG
+Kopie nach privat/uebersichten. Eine separate, freigegebene Ausgabe erstellen.
+
+Name und belegter Geburtsname
+Bekannte Lebensdaten, Ereignisart und Genauigkeit
+Elternrollen, Partner und Kinder
+Orte, Arbeit und wichtige Lebensstationen
+Kurze zusammenhängende Geschichte für die Familie
+Ungeklärte Einzelheiten direkt an der jeweiligen Angabe
+Erklärung, welche Quelle die Aussage trägt
+Erlaubtes Bild, Bildunterschrift, Quelle und Nutzungsrecht
+Verweis zu anderen freigegebenen Personen
+
+Vor Weitergabe interne Anleitungen, offene Arbeitsfragen, private Kontaktdaten
+und lokale Dateipfade entfernen. Eigene Freigabekopie vollständig neu öffnen.

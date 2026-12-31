@@ -1,0 +1,11 @@
+# Aus Belegen eine lesbare Geschichte schreiben
+
+**Porträt.** Wähle eine konkrete, belegte Szene im Sinne eines dokumentierten Vorgangs. Eröffne etwa mit dem Ereignis und dem Ort. Ordne im nächsten Satz die Beteiligten ein. Füge nötigenfalls einen kurzen sachlichen Vorbehalt an. Jeder Absatz erhält eine erreichbare Quellenangabe. Arbeitsaufträge, Suchlisten und ältere Deutungen gehören in die private Chronik der Forschung. Eine fehlende Elternangabe darf offenbleiben. Ein einzelnes Dokument liefert selten ein vollständiges Lebensbild.
+
+**Zeittafel und Orte.** Stelle Datum, Ereignis, damalige Ortsbezeichnung, Beleg und Reichweite nebeneinander. „Um 1880“ ist kein 1. Januar. Halte Kalender und mögliche Umrechnung getrennt. Ein Taufort kann zur Orientierung dienen, wenn er ausdrücklich so beschriftet wird. Weise einen Wechsel des Wohnorts nur zwischen nachgewiesenen Stationen aus. Verschiedene Hausnummern können auch eine Umnummerierung anzeigen. Besitz, Aufenthalt, Arbeit und Herkunft getrennt beschreiben.
+
+**Tafel und Buch.** Wähle die Ausgangsperson und zähle Generationen ab 0. Bei einer Grenze von drei Generationen kläre, ob die Ausgangsperson mitzählt, falls das Ergebnis davon abhängt. Vergleiche am Ende erwartete und tatsächlich dargestellte Personen. Bei Ahnenschwund erscheint eine Person auf mehreren Wegen. Führe ihr Porträt einmal, mit Rückverweisen an den weiteren Stellen. Zeige belegte Rollen mit ihrer Bezeichnung. Für Seitenzweige einen eindeutigen Anschluss an den Hauptzweig angeben.
+
+**Bild und Beleg.** Gib Urheber oder Sammlung, Titel oder Signatur, Seite, Eintrag und nötigenfalls Bildnummer an, soweit erlaubt. Trenne Beschriftung, Deutung und moderne Übersetzung. Ohne Bildrechte genügen Kurzbeleg und ein sachlicher Hinweis. Keine geheimen Zugangslinks. Bei einer Karte oder Bilddatei auch Legende, Alternativtext, eingebettete Angaben und Dateinamen prüfen.
+
+**Vor einer Weitergabe.** Lies die Ausgabe aus Sicht der Empfänger. Können sie jeden Beleg finden? Sind mitgeteilte Tatsachen wirklich freigegeben? Kontrolliere auch indirekte Hinweise, Suchfeld, PDF-Metadaten, Kommentare, sichtbare und versteckte Inhalte. Nutze eine neue Datei ohne Änderungsverlauf. Familienkreise können unterschiedliche Fassungen benötigen. Bei einem Widerruf bisherige Empfänger, Kopien und Rücksprungstände getrennt klären.

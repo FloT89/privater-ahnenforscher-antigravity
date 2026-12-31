@@ -1,0 +1,13 @@
+KONTROLLSTAND DES BAUMS
+Kopie nach privat/stammbaum. Datum, Baumkürzel und laufende Nummer verwenden.
+
+Baumname, Programm, Baumkennung, Zeitpunkt und Bearbeiter
+Betroffene Kennungen und gespeicherter Stand
+Je Person   P / Programmnummer / Name / Ereignis / Datum / Ort / Z / Status
+Je Beziehung   Kind / Elternteil / Rolle / F / Z / Gegenrichtung geprüft
+Partner und Ehe jeweils mit Datum und Quelle
+Letztes Wort der längsten Notiz
+Geprüfte Kopie des Rückexports unter privat/exporte
+Fehlende oder gefilterte Angaben und warum
+Unterschiede zum vorherigen Stand
+Verwendete Fassung für die Ausgaben

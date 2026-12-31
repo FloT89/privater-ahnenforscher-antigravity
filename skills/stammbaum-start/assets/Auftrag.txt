@@ -1,0 +1,15 @@
+AUFTRAG FÜR EINEN ZWEIG
+Kopie nach kontextpakete, dort je Zweig die Ordner offen und erledigt einrichten.
+Keine automatische Übermittlung. Für Generation 0 und 1 keine offenen Aufgaben.
+
+Auftrag, Datum, bearbeitende Person und Frage R
+Gewünschtes Ergebnis und klare Suchgrenze
+Gesicherter Weg vom letzten belegten Vorfahren
+Fundstellen mit erlaubten Auszügen
+Wichtige Gegenhypothese und entscheidender Nachweis
+Geprüfte Bücher, Lücken und noch nicht gelesene Stellen
+Dienst oder Empfänger, Übermittlung erlaubt für, Kostenrahmen und Stopp
+Geplanter Abgleich am Original
+Status und letzte Antwort
+Ergebnis geprüft am, neu / bekannt / verworfen / offen
+Abschlussdatum oder genaue Reststelle

@@ -1,0 +1,16 @@
+# Regeln für dieses private Familienprojekt
+
+Arbeite im ausdrücklich freigegebenen Bereich und prüfe vorab den Stand.
+Verwende nur die zu diesem Projekt gehörenden Dateien und Zugänge.
+Behandle Originale als unveränderlich. Erhalte fremde Änderungen und Kennungen.
+Nur ein Bearbeiter schreibt gleichzeitig. Sichere vor Eingriffen die betroffenen Daten.
+Verlange für jede Aussage die genaue Stelle. Unterscheide Wortlaut und Deutung,
+Beleg, Hypothese, Widerspruch und Unbekanntes. Erfinde keine Personen oder Daten.
+Halte Geburt und Taufe, Tod und Begräbnis sowie Beziehungsarten getrennt.
+Für Generation 0 und 1 auch bei Seitenzweigen nur vorhandene Belege und gesicherte
+Angaben pflegen. Keine offenen Forschungsfragen zu diesen Generationen.
+Halte Arbeitsfragen und private Informationen aus der Familienausgabe heraus.
+Zeige Änderungen vor dem Schreiben. Keine Übertragung an weitere Dienste,
+Kosten, Kontaktaufnahme, Löschung oder Veröffentlichung ohne Auftrag.
+Prüfe die tatsächliche Speicherung an jeder betroffenen Stelle und halte den
+nächsten Schritt fest. Familienakten, Scans, Exporte und Sicherungen bleiben aus Git.

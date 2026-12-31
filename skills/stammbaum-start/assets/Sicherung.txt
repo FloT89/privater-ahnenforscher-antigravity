@@ -1,0 +1,16 @@
+SICHERUNG UND RÜCKHOLPROBE
+Kopie nach privat/nur-lokal. Einen zweiten Nachweis getrennt aufbewahren.
+
+Stand, Datum, verantwortliche Person und Speicherort
+Enthaltene Dateien und Ausnahmen
+Zusätzliche Dienstsicherungen, Medien und Datenbank falls vorhanden
+Zweiter unabhängiger Datenträger
+Prüfsummen oder Dateivergleich
+Neuer, getrennter Ordner für die Wiederherstellung
+Ergebnis Vollständigkeit und Inhaltsvergleich
+Geöffnete Akte, Quelle, Kontrollstand, Ausgabe und geprüfte Verweise
+Zeitpunkt der letzten erfolgreichen vollständigen Rückholprobe
+Spätere nicht enthaltene Änderungen
+Rückweg bei einem Fehler
+
+Keine Zugangsdaten eintragen.

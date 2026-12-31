@@ -1,0 +1,11 @@
+# Die Schrift im Zusammenhang lesen
+
+- Erster Durchgang möglichst ohne erwarteten Namen. Ein vorgegebener Name ist eine zu prüfende Vermutung. Suche gleich geschriebene Buchstaben in sicher lesbaren Wörtern derselben Hand. Vergleiche Großbuchstaben, Unterlängen, Endungen, Ziffern und Abkürzungen.
+- Ermittle bei einem Kirchenbuch erst die Eintragsgrenze. Ein Strich kann zwei Daten trennen oder ein Wiederholungszeichen sein. Folge der Grundlinie bis zum Rand. Eine weit über die Spalte laufende Berufsbezeichnung gehört nicht automatisch zur Nachbarperson.
+- Markiere Abschnitte mit Spalte und Zeilennummer. Verwende [unleserlich], [Lesung?], [abgeschnitten] oder zwei begründete Lesarten. Gib sichere Buchstaben auch bei einem unvollständigen Wort wieder. Keine Ergänzung aus dem Stammbaum in der Abschrift.
+- Bei fremder Sprache erst den Wortlaut, dann eine Arbeitsübersetzung. Kasus, historische Schreibweisen, weibliche Namensformen, Ortsbezeichnungen und Hausnamen mit dem lokalen Gebrauch abgleichen. Namen für die Suche zusätzlich normalisieren. Die Quelle behält ihren Wortlaut.
+- Datumsangaben, Jahreswechsel, örtliche Kalender und unklare Monatskürzel im Original erhalten. Keine Umrechnung ohne belegten Kalender und Ort. Bewahre Ausgangswert, Rechenweg und Ergebnis getrennt. Bei Altersangaben ein Intervall angeben und ungenaue Altersmeldungen mitdenken.
+- Unterscheide die erste Hand, spätere Ergänzungen, Streichungen, Legitimations- und Berichtigungsvermerke. Prüfe Verweiszeichen, Datum und Zuordnung. Aus einem Nachtrag folgt nicht automatisch biologische Abstammung.
+- Unterscheide fehlende Zeile, falsche Spalte, abweichenden Namen, Zahlendreher und falsche Rolle. Bei einer kritischen Stelle zitiere das entscheidende Wort samt Lage und benenne die Auswirkung beider Lesarten.
+
+Eine automatische Schrifterkennung liefert eine weitere Lesung. Vergleiche am Bild. Gib vorhandenen Lesungen Vorrang vor unnötigen neuen Übermittlungen. Falls ausdrücklich gewünscht, zeige vor einer externen Leseprobe Empfänger, Ausschnitt, Rechte und mögliche Kosten. Keine eigenständige Übertragung von Familienmaterial. Bei einer manuellen Zweitlesung den Ausschnitt mit Überschriften vorlegen, den erwarteten Namen offenlassen.

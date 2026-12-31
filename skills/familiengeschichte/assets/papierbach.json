@@ -1,0 +1,186 @@
+{
+  "format": "ahnenforscher-1",
+  "projekt": "Papierbach",
+  "version": 1,
+  "vorgaenger": null,
+  "datum": "2026-12-31",
+  "ausgang": "P0004",
+  "personen": [
+    {
+      "id": "P0004",
+      "name": "Marta Lind",
+      "status": "verstorben",
+      "zeigen": true
+    },
+    {
+      "id": "P0008",
+      "name": "Johann Lind",
+      "status": "verstorben",
+      "zeigen": true
+    },
+    {
+      "id": "P0009",
+      "name": "Eva Falk",
+      "status": "verstorben",
+      "zeigen": true
+    },
+    {
+      "id": "P0010",
+      "name": "Georg Kern",
+      "status": "verstorben",
+      "zeigen": true
+    }
+  ],
+  "quellen": [
+    {
+      "id": "Q0001",
+      "titel": "Trauungsbuch T3",
+      "herkunft": "Erfundene Pfarre Papierbach"
+    },
+    {
+      "id": "Q0002",
+      "titel": "Taufbuch B2",
+      "herkunft": "Erfundene Pfarre Papierbach"
+    },
+    {
+      "id": "Q0003",
+      "titel": "Familienalbum",
+      "herkunft": "Erfundene private Sammlung"
+    }
+  ],
+  "stellen": [
+    {
+      "id": "Z0001",
+      "quelle": "Q0001",
+      "stelle": "Seite 26, Aufnahme 31, Nr. 8",
+      "wortlaut": "",
+      "kurzbeleg": "Papierbach, Trauungsbuch T3, Seite 26, Aufnahme 31, Nr. 8.",
+      "zeigen": true
+    },
+    {
+      "id": "Z0002",
+      "quelle": "Q0002",
+      "stelle": "Seite 14, Aufnahme 18, Nr. 7",
+      "wortlaut": "",
+      "kurzbeleg": "Papierbach, Taufbuch B2, Seite 14, Aufnahme 18, Nr. 7.",
+      "zeigen": true
+    },
+    {
+      "id": "Z0003",
+      "quelle": "Q0002",
+      "stelle": "Seite 14, Aufnahme 18, Nr. 9",
+      "wortlaut": "",
+      "kurzbeleg": "Anderes Kind aus Haus 21",
+      "zeigen": false
+    },
+    {
+      "id": "Z0004",
+      "quelle": "Q0003",
+      "stelle": "Foto 2, Rückseite, erste Zeile",
+      "wortlaut": "Geburtstag 6. Mai?",
+      "kurzbeleg": "Privates Foto",
+      "zeigen": false
+    }
+  ],
+  "aussagen": [
+    {
+      "id": "A0001",
+      "person": "P0004",
+      "art": "Taufe",
+      "datum": "6. Mai 1888",
+      "satz": "In Papierbach wurde an diesem Tag Marta Lind aus Haus 12 getauft. Das Geburtsfeld blieb leer.",
+      "stellen": [
+        "Z0002",
+        "Z0001"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    },
+    {
+      "id": "A0002",
+      "person": "P0004",
+      "art": "Trauung",
+      "datum": "14. Oktober 1911",
+      "satz": "Marta Lind heiratete Georg Kern. Der Traueintrag nennt ihre Eltern und den Tag ihrer Taufe.",
+      "stellen": [
+        "Z0001"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    },
+    {
+      "id": "A0003",
+      "person": "P0008",
+      "art": "Beruf",
+      "datum": "1888",
+      "satz": "Im Taufeintrag seiner Tochter wird Johann Lind als Tischler bezeichnet.",
+      "stellen": [
+        "Z0002"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    },
+    {
+      "id": "A0004",
+      "person": "P0004",
+      "art": "Geburt",
+      "datum": "",
+      "satz": "Die Notiz am Foto könnte einen Geburtstag meinen.",
+      "stellen": [
+        "Z0004"
+      ],
+      "status": "Hypothese",
+      "zeigen": false
+    }
+  ],
+  "beziehungen": [
+    {
+      "id": "B0001",
+      "von": "P0004",
+      "zu": "P0009",
+      "gruppe": "F0001",
+      "art": "elternteil",
+      "rolle": "Mutter laut Taufeintrag",
+      "stellen": [
+        "Z0002"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    },
+    {
+      "id": "B0002",
+      "von": "P0004",
+      "zu": "P0008",
+      "gruppe": "F0001",
+      "art": "elternteil",
+      "rolle": "Vater laut Taufeintrag",
+      "stellen": [
+        "Z0002"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    },
+    {
+      "id": "B0003",
+      "von": "P0004",
+      "zu": "P0010",
+      "gruppe": "F0002",
+      "art": "paar",
+      "rolle": "Ehemann laut Traueintrag",
+      "stellen": [
+        "Z0001"
+      ],
+      "status": "belegt",
+      "zeigen": true
+    }
+  ],
+  "journal": [
+    "Vollständig erfundene Übung. Alle Lebensstatus und Freigaben sind Teil der Aufgabe.",
+    "Nr. 7 passt über beide Eltern, den Beruf und Haus 12. Nr. 9 betrifft das Kind eines anderen Paares in Haus 21."
+  ],
+  "weiter": "Rückseite des Fotos nur als ungeklärten Hinweis behandeln.",
+  "privat": {
+    "uebung": true,
+    "hinweis": "Keine Einträge daraus in echte Familien übernehmen."
+  }
+}

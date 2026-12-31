@@ -1,0 +1,12 @@
+ORT, HAUS UND ZUSTÄNDIGKEIT
+Kopie nach privat/orte. Als O-Nummer mit der Endung .txt speichern.
+
+Ort O und Schreibweise in der Quelle
+Heutige Zuordnung und Beleg
+Damals geltende Pfarre, Gemeinde, Bezirk, Land und Zeitraum
+Hausnummer, Hofname, Adresse und zugehörige Zeit
+Rolle des Orts   Geburt / Taufe / Wohnort / Herkunft / weiteres Ereignis
+Person P, Ereignis, Datum, Stelle Z in Q
+Beleg für die Ortszuordnung
+Kartenpunkt, Genauigkeit und Freigabe
+Unsicherheit, gleichnamige Orte und Alternativen

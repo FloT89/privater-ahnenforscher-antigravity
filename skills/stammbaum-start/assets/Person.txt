@@ -1,0 +1,27 @@
+PERSONENAKTE
+Kopie nach privat/personen. Als P-Nummer mit der Endung .txt speichern.
+
+P-Nummer, Stand und gegebenenfalls Programmkennung
+Name, Geburtsname, Varianten und Fundstellen
+Lebendstatus   lebend / verstorben / unbekannt
+Berufe, Orte und Zeiträume mit Fundstellen
+
+Für jede Aussage einen eigenen Abschnitt kopieren
+Laufende Aussage in dieser Akte
+Datum im Wortlaut und Genauigkeit
+Ereignis, Rolle des Ortes und Ort O
+Stelle Z in Quelle Q
+Was trägt die Quelle? Welche Einwände gibt es?
+Bewertung   belegt / Hypothese / widersprüchlich / unbekannt
+
+Für jede Beziehung getrennt
+Andere Person P, Gruppe F und Richtung
+Genannte Rolle, Beziehungsart, Zeitraum
+Stelle Z und Bewertung
+
+Kurzer Familientext mit Beleggrenzen
+Zulässiger Verweis auf Frage R ab Generation 2
+Änderungen mit Datum, Grund und früherer Zuordnung
+
+Generation 0 und 1 einschließlich Seitenzweigen nur mit vorhandenen Belegen
+und gesicherten Angaben führen. Keine offenen Forschungsfragen dazu anlegen.

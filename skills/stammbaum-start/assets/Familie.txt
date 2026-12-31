@@ -1,0 +1,18 @@
+FAMILIE ODER BEZIEHUNGSGRUPPE
+Kopie nach privat/familien. Als F-Nummer mit der Endung .txt speichern.
+
+Familie F, Stand und beteiligte Personen P
+
+Für jede Verbindung getrennt
+Erste Person P und Rolle
+Zweite Person P und Rolle
+Art der Beziehung genau nach Quelle, ggf. unklar
+Zeitraum oder Datum mit Genauigkeit
+Ort und Rolle des Ortes
+Quelle Q mit genauer Stelle Z
+Stützende und widersprechende Angaben
+Bewertung und Begründung
+Gegenrichtung in beiden Akten geprüft am
+
+Eine Elternangabe belegt für sich keine Ehe.
+Weitere Partnerschaften und Eheschließungen getrennt führen.

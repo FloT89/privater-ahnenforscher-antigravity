@@ -1,0 +1,18 @@
+MEIN STAMMBAUM
+
+Diese Arbeitsmappe bleibt bei dir. Jede Familie beginnt mit einer eigenen Kopie.
+
+1. Entpacke die ganze Mappe. Lege in privat/Kennungen.txt ein Projektkürzel und die Ausgangsperson fest. Wenn du für eine andere Person forschst, steht sie am Anfang.
+2. Kopiere vorlagen/Person.txt nach privat/personen und nenne die Kopie P0001.txt. Trage ein, was du wirklich weißt. Unbekanntes darf leer bleiben.
+3. Nimm eine Unterlage. Kopiere vorlagen/Quelle.txt nach privat/quellen/Q0001.txt. Vergib Z0001 für die erste genaue Stelle. Notiere in privat/Freigaben.txt, wer das Stück wofür nutzen darf.
+4. Übernimm eine begründete Verbindung in eine Kopie von vorlagen/Familie.txt unter privat/familien. Prüfe den Weg vom Kind zu den Eltern und wieder zurück.
+5. Lege ein Journal unter privat/forschung an. Schreibe zum Schluss in privat/Weiterarbeit.txt, was du wirklich geprüft hast. Das reicht für den nächsten Einstieg.
+6. Für längere Arbeiten kannst du einen digitalen Stand anlegen lassen. Das leere Muster und seine Beschreibung liegen in vorlagen. Jede neue Fassung unter privat/stammbaum ablegen. Inhalt zuerst prüfen und alte Fassungen behalten.
+7. Lege eine unabhängige Sicherung auf einem anderen Datenträger an. Prüfe an einer Kopie, ob du deine Akten und Originale wieder öffnen kannst.
+
+Für die Familie nur eine eigene, geprüfte Lesefassung herausgeben. Die gesamte Arbeitsmappe enthält private Notizen. Sie gehört weder in eine Veröffentlichung noch als Ganzes in einen Chat.
+
+Für die regelmäßige Kontrolle genügt am Anfang ein Punkt aus vorlagen/Pruefplan.txt. Mit dem separaten KI-Arbeitsauftrag kannst du in einem anderen Chat auch ohne dieses Plugin weitermachen. Deine ausgefüllten Unterlagen bleiben bei dir.
+
+Das Handbuch liegt unter https://ahnenforscher.florian-tiefenbacher.chatgpt.site/downloads/Handbuch.pdf bereit. Beginne mit Seite 4. Seite 37 enthält die ausfüllbare Ahnentafel. Das Webseitenmuster im Vorlagenordner ist ein erfundenes Beispiel. Du brauchst dafür und für den Einstieg kein Online-Stammbaumkonto.
+Für die Familienansicht auf Android lies vorlagen/Android.txt und das Handbuch ab Seite 53. Die Handy-Vorlage enthält ein eigenes, erfundenes Beispiel. Entpacke sie getrennt von deiner privaten Mappe.

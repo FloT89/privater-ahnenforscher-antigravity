@@ -1,0 +1,35 @@
+AHNENFORSCHER AUF ANDROID
+Handbuch, Kapitel X • Neutrale Vorlage für ein eigenes Familienbuch
+
+Zum Kennenlernen brauchst du keine eigenen Unterlagen. Die Übung aus Papierbach ist frei erfunden. Die App zeigt bereits die Lösung. Vergleiche zuerst die Taufen, wenn du selbst entscheiden möchtest.
+
+SO ÖFFNEST DU DAS BEISPIEL
+Entpacke die kostenlose Handy-Vorlage. Öffne in Papierbach die Datei index.html im Browser. Bei einer gehosteten Fassung öffne die HTTPS-Adresse der Übung direkt in Chrome. Tippe auf Personen und suche nach „Eva“. Tippe auf Eva Falk, dann auf „Verbindung suchen“ und auf Georg Kern. Der Weg führt über Marta. Öffne Beleg 1 und folge dem Namen zurück. Die Elternrolle stammt aus dem Eintrag. Der Tauftag ist kein gesichertes Geburtsdatum.
+
+SO ERZEUGST DU EINE EIGENE KOPIE
+Zum Lesen reicht ein Browser. Für eine neue Ausgabe kannst du das Plugin bitten oder die Vorlage am Computer ohne KI verwenden. Du brauchst Python 3.11 oder neuer und die vollständig entpackte Handy-Vorlage. In einer entpackten Kopie des Plugins ist der entsprechende Ordner skills/familiengeschichte.
+
+1. Öffne im Ordner mit scripts und assets ein Terminal. Gib unter Windows zuerst py --version ein. Falls du darauf nur mit python eine Versionsangabe bekommst, ersetze py in den Befehlen durch python. Unter Linux heißt der Befehl gewöhnlich python3.
+2. Probiere es mit dem Muster. Dieser Befehl gehört in eine einzige Zeile.
+py -B scripts/handyansicht.py assets/papierbach.json Probe.zip
+3. Entpacke Probe.zip in einen neuen Ordner. Öffne index.html. Erwartet werden vier Personen, drei Aussagen, drei Verbindungen und zwei Belege. Die zweite Marta und die Vermutung vom Foto gehören nicht in die Ansicht.
+4. Für den ersten Eintrag ohne Bearbeitung von JSON gib am eigenen Computer ein
+py -B scripts/erste_person.py
+Das Programm fragt genau eine verstorbene Person und eine belegte Angabe ab. Prüfe jede Freigabe. Bei Unsicherheit brich mit Strg+C ab. Das Ergebnis heißt Auswahl.json. Bei einem bestehenden Projekt verwende stattdessen eine geprüfte Kopie anhand von Arbeitsstand.md und Arbeitsstand.json. Übernimm eigene Kennungen. Verwende bei der ersten eigenen Angabe den Status „verstorben“ nur bei gesichertem Tod und die Freigabe zeigen nur nach Einzelprüfung. Eine Aussage muss belegt sein und eine zugelassene Fundstelle haben. Prüfe Namen, freie Texte, Dritte und die Lesergruppe. Lasse Ungeklärtes und persönliche Daten Minderjähriger weg.
+5. Prüfe, dass Auswahl.json neben dem Ordner scripts liegt. Die vollständige Arbeitsmappe bleibt außerhalb dieses Ordners. Rufe auf
+py -B scripts/handyansicht.py Auswahl.json Familie-01.zip
+6. Prüfe die entpackte Ausgabe in einem neuen Ordner. Nur diese vier Dateien gehören zur Lesefassung.
+index.html
+app.webmanifest
+app-192.png
+app-512.png
+Prüfe auch den Quelltext von index.html. Die ganze sichtbare Auswahl steht lesbar darin. Fehlende Freigaben nie durch ein pauschales „ja“ ersetzen.
+
+SCHÜTZE DIE APP VOR DEM HOCHLADEN
+Die ZIP-Datei und die HTML-Datei haben keine eigene Anmeldung. Bewahre beide geschützt auf. Nutze zum Üben nur Papierbach. Für echte Familien ist eine eigene HTTPS-Adresse mit vorgeschalteter Anmeldung für die gesamte Website nötig. Seiten 29 bis 32 und 56 bis 58 erklären die Einrichtung. Teste getrennt ohne Anmeldung, mit berechtigtem Zugang und mit einem ausgeschlossenen Zugang. Berücksichtige direkte Dateiadressen, alternative Adressen, Vorschauen, Zwischenspeicher und alte Fassungen. Nie das gesamte Projekt, das Werkzeug oder die Eingabedatei hochladen.
+
+INSTALLIEREN
+Öffne die geschützte Adresse in Chrome für Android, melde dich an und öffne das Menü mit den drei Punkten. Wähle je nach Anzeige „Installieren und Verknüpfung erstellen“ oder „Zum Startbildschirm hinzufügen“ und dann „Installieren“. Fehlt diese Auswahl, lies im Browser. Eine lokale Datei ist eine Vorschau. Die Web-App nutzt keine eigene Offline-Ablage. Neue Inhalte entstehen durch eine neue, geprüfte Ausgabe. Widerrufene Rechte online entfernen und bereits verteilte Kopien gesondert klären.
+
+Hilfe zur Installation
+https://support.google.com/chrome/answer/9658361?hl=de&co=GENIE.Platform%3DAndroid

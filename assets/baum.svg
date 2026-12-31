@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="Ahnenforscher">
+  <rect x="3" y="3" width="122" height="122" rx="33" fill="#F7F2E6"/>
+  <g fill="none" stroke="#144F46" stroke-width="8" stroke-linecap="round">
+    <path d="M64 103V61M64 93C63 73 36 83 36 55M64 93C65 73 92 83 92 55"/>
+  </g>
+  <g fill="#144F46">
+    <path d="M64 61C46 49 51 30 64 16C77 30 82 49 64 61ZM36 59C20 58 16 44 17 30C32 31 44 42 36 59ZM92 59C84 42 96 31 111 30C112 44 108 58 92 59Z"/>
+  </g>
+  <g fill="#558668">
+    <path d="M41 84C26 91 15 81 12 66C27 61 39 68 41 84ZM87 84C89 68 101 61 116 66C113 81 102 91 87 84Z"/>
+  </g>
+  <circle cx="64" cy="104" r="11.5" fill="#144F46"/>
+  <circle cx="64" cy="104" r="6" fill="#D69753"/>
+</svg>
